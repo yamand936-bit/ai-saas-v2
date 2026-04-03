@@ -1,0 +1,18 @@
+{
+  "Common": {
+    "dashboard": "Dashboard",
+    "chat": "Chat",
+    "products": "Products",
+    "usage": "Usage",
+    "settings": "Settings",
+    "account": "Account",
+    "admin": "Admin Panel",
+    "logout": "Logout"
+  },
+  "Auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "login_button": "Sign In"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "Common": {
+    "dashboard": "Gösterge Paneli",
+    "chat": "Sohbet",
+    "products": "Ürünler",
+    "usage": "Kullanım",
+    "settings": "Ayarlar",
+    "account": "Hesap",
+    "admin": "Yönetici Paneli",
+    "logout": "Çıkış Yap"
+  },
+  "Auth": {
+    "login": "Giriş Yap",
+    "email": "E-posta",
+    "password": "Şifre",
+    "login_button": "Giriş"
+  }
+}
