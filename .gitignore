@@ -1,3 +1,7 @@
 .env
 .env.runtime
-__pycache__
+node_modules/
+__pycache__/
+*.pyc
+.next/
+dist/
